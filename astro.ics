@@ -1,0 +1,1523 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//piton-calendars//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Moon phases, eclipses, meteor showers, planets. Source: canto
+ nbecker.com astronomy calendar.
+X-WR-CALNAME:Moon & Astronomy
+BEGIN:VEVENT
+SUMMARY:Quadrantids Meteor Shower
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260105
+DTSTAMP:20200101T000000Z
+UID:6304b2eee14a834c@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is an above-average meteor shower\, capable of producing 
+ up to 40 meteors per hour at peak. The shower runs January 1–5\, peaking
+  overnight on January 3–4. This year it lands squarely on a supermoon (d
+ oh!)\, washing out all but the brightest shooting stars. Best viewing is a
+ fter midnight from a dark location. Meteors radiate from the constellation
+  Boötes\, but can appear anywhere in the sky. The Quadrantids are a memor
+ ial to an extinct comet—likely the object known as 2003 EH1.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earth at Perihelion
+DTSTART;VALUE=DATE:20260103
+DTEND;VALUE=DATE:20260104
+DTSTAMP:20200101T000000Z
+UID:6aacb436c8b73893@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:"Earth at Perihelion" refers to the point in Earth's orbit whe
+ re it is nearest from the Sun\, a phenomenon that occurs annually. During 
+ perihelion\, Earth will be at its minimum distance from the Sun\, which sl
+ ightly intensifies the sunlight received but has a minimal impact on globa
+ l temperatures due to Earth's axial tilt\, which creates seasonal variatio
+ ns. This event coincides with winter in the Northern Hemisphere and summer
+  in the Southern Hemisphere.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Supermoon (Wolf)
+DTSTART:20260103T100250Z
+DTEND:20260103T101750Z
+DTSTAMP:20200101T000000Z
+UID:e72891fafa1ffc47@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Why a "Wolf Moon"? As creatures well-adapted to winter conditi
+ ons\, wolves are often observed howling during the crisp\, cold months –
+  a behavior that is thought to reflect excitement and contentment with the
+  wintry landscape. This is the first of three supermoons for this year. Th
+ e next ones are in November and December.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:✨ Another Year of Stellar Events
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+DTSTAMP:20200101T000000Z
+UID:6146eab9ec4a21c8@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:If you are reading this entry\, then your subscription to Cant
+ on Becker's Moon and Astronomical Events calendar is working properly. You
+ r calendar should now show special events through to the end of 2026\, and
+  moon phases another year or two past that. If you like meteor showers\, y
+ ou're in for a treat. Both the Perseids and Geminids "king" showers will b
+ e free of any competition from the moon this year. March 3 gives us a near
+ -total lunar eclipse that most world can watch. As this calendar enters it
+ s 19th year of publication\, I'd like to extend thanks to everyone who sen
+ t in suggestions\, corrections\, and donations. Hopefully every donor has 
+ received a personal thank you (and free stickers\, if you asked for them.)
+  As always\, please contact me if you see any mistakes or omissions.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jupiter Crazy Bright
+DTSTART;VALUE=DATE:20260110
+DTEND;VALUE=DATE:20260111
+DTSTAMP:20200101T000000Z
+UID:3fffffa02aad2fc9@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Jupiter will be at opposition — its nearest point to Earth t
+ his year\, making it exceptionally bright and visible throughout the entir
+ e night. This event offers the optimal opportunity to observe and photogra
+ ph Jupiter\, along with its moons. With a medium-sized telescope\, you can
+  view details in Jupiter's cloud bands. Using a good pair of binoculars\, 
+ you should be able to spot the four largest moons of Jupiter\, known as th
+ e Galilean moons (discovered by Galileo Galilei in 1610)\, appearing as di
+ stinct bright spots on either side of the planet. Beyond these\, astronome
+ rs have discovered 76 more Jovain moons since Galileo's time. Fun fact: Ju
+ piter emits more heat than it receives from the Sun! Jupiter generates its
+  own heat as a result of perpetually (and slowly) shrinking and compressin
+ g\, converting gravitational potential energy into thermal energy.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260110T154820Z
+DTEND:20260110T160320Z
+DTSTAMP:20200101T000000Z
+UID:c2b1c389b3e3072f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260118T195154Z
+DTEND:20260118T200654Z
+DTSTAMP:20200101T000000Z
+UID:be3e748fc485b845@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260126T044720Z
+DTEND:20260126T050220Z
+DTSTAMP:20200101T000000Z
+UID:4b061ecb59550c15@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Imbolc
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+DTSTAMP:20200101T000000Z
+UID:557a45e84daf010b@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Imbolc anticipates the first signs of Spring\, falling approxi
+ mately "cross-quarter" between the Winter Solstice and Spring Equinox (in 
+ the Northern Hemisphere).
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Snow)
+DTSTART:20260201T220910Z
+DTEND:20260201T222410Z
+DTSTAMP:20200101T000000Z
+UID:be81d8bbd90ad44a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260209T124303Z
+DTEND:20260209T125803Z
+DTSTAMP:20200101T000000Z
+UID:f5f130220419e2d1@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260217T120104Z
+DTEND:20260217T121604Z
+DTSTAMP:20200101T000000Z
+UID:d7a7f3bb7345f6f8@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260224T122733Z
+DTEND:20260224T124233Z
+DTSTAMP:20200101T000000Z
+UID:97fc7713de5ee80c@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Begins
+DTSTART;VALUE=DATE:20260225
+DTEND;VALUE=DATE:20260226
+DTSTAMP:20200101T000000Z
+UID:578cfde0ae9ecdd3@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Time to review your computer backup strategy. It is not time t
+ o buy new electronic gadgets. Mercury Retrograde is of particular interest
+  to *astrologically* minded folks\, and some people who have to deal with 
+ communications technology. See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon\, Total Lunar Eclipse\, and Lantern Festival
+DTSTART:20260303T113749Z
+DTEND:20260303T115249Z
+DTSTAMP:20200101T000000Z
+UID:656314a45f770952@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The full eclipse is visible from the western United States and
+  Canada\, Japan\, eastern China\, and eastern Australasia. Speaking of Chi
+ na: the Lantern Festival (Yuanxiao Jie) occurs at the end of the lunar yea
+ r\, concluding Chinese New Year festivities. The night sky is filled with 
+ colorful lanterns\, symbolizing good fortune and family reunion. Tradition
+ ally\, people celebrate by displaying lanterns\, solving riddles written o
+ n them\, and eating sweet rice balls (tangyuan)\, symbolizing unity and wh
+ oleness. According to legend\, the Jade Emperor\, ruler of heaven and usua
+ lly celebrated for being a great friend to humanity\, became enraged when 
+ a town killed his favorite sacred goose. In his fury\, he planned to destr
+ oy the town with a storm of fire on the 15th lunar day. The Jade Emperor's
+  daughter\, sympathizing with the innocent people\, warned them of her fat
+ her's plan. The townspeople then lit lanterns throughout the town and set 
+ off firecrackers to make it appear as if the town was already burning. Foo
+ led by this\, the Jade Emperor decided not to send down the fire. Pyromani
+ acs\, get in on the fun! Here's a video that shows you how to make your ow
+ n flying fire lantern: https://www.youtube.com/watch?v=mHyAefvWpXA
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260311T093826Z
+DTEND:20260311T095326Z
+DTSTAMP:20200101T000000Z
+UID:f4a1ef4b05f45729@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260319T012324Z
+DTEND:20260319T013824Z
+DTSTAMP:20200101T000000Z
+UID:e0c526f031cae60a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Ends
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+DTSTAMP:20200101T000000Z
+UID:f7977d188c1e3729@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is primarily of interest to *astrologically* minded folks
+ . See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:March Equinox
+DTSTART:20260320T144514Z
+DTEND:20260320T150014Z
+DTSTAMP:20200101T000000Z
+UID:3e8593a7a989362a@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is the date when night and day are most nearly the same l
+ ength. If you live in the northern hemisphere\, happy first day of spring!
+  In the southern hemisphere\, the vernal equinox corresponds to the first 
+ day of fall.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Canton's Birthday!
+DTSTART;VALUE=DATE:20260324
+DTEND;VALUE=DATE:20260325
+DTSTAMP:20200101T000000Z
+UID:a6d654ef25f3f6a6@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Who's Canton? He's the fellow who updates your astronomy calen
+ dar (full moons\, equinoxes\, meteor showers\, etc.) from his laptop in th
+ e high mountains (and dark skies) of Santa Fe\, New Mexico. It's his birth
+ day today! https://cantonbecker.com/astronomy-calendar/#credit This astron
+ omy calendar is an effort of love and no reciprocity is expected. But for 
+ the first time since the calendar started in 2007\, donations are now welc
+ omed if you'd like to help with hosting costs or buy Canton a coffee. To d
+ onate\, or to say thank you\, or to report an error (!) please visit the l
+ ink above.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260325T191737Z
+DTEND:20260325T193237Z
+DTSTAMP:20200101T000000Z
+UID:3d9bdb17ea74957e@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20260402T021154Z
+DTEND:20260402T022654Z
+DTSTAMP:20200101T000000Z
+UID:81964414d151db17@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Most Visible
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+DTSTAMP:20200101T000000Z
+UID:c578b91a39a25744@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is the best time to try to spot Mercury this year\, when 
+ Mercury is at its greatest western elongation. Look for it before sunrise
+ \, low in the eastern sky. Unlike our other inner-planet neighbor Venus\, 
+ Mercury is hard to see with the naked eye... but it is visible. Are you up
+  for the challenge?
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260410T045133Z
+DTEND:20260410T050633Z
+DTSTAMP:20200101T000000Z
+UID:5f8ec15625e51d0a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260417T115144Z
+DTEND:20260417T120644Z
+DTSTAMP:20200101T000000Z
+UID:ef18f2a1882ba7ee@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lyrids Meteor Shower
+DTSTART;VALUE=DATE:20260422
+DTEND;VALUE=DATE:20260424
+DTSTAMP:20200101T000000Z
+UID:0358b35102d50ccc@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This year\, the first quarter moon will set shortly after midn
+ ight leaving dark skies for what should be a great show. The Lyrid meteor 
+ shower – April’s shooting stars – lasts from about April 15 to 29. A
+ bout 10 to 15 meteors per hour can be expected around the shower’s peak
+ \, in a dark sky. The Lyrids are known for uncommon surges that can someti
+ mes bring the rate up to 100 per hour. Those rare outbursts aren’t easy 
+ to predict\, but they’re one of the reasons the tantalizing Lyrids are w
+ orth checking out. The radiant for this shower is near the bright star Veg
+ a in the constellation Lyra.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260424T023139Z
+DTEND:20260424T024639Z
+DTSTAMP:20200101T000000Z
+UID:3d0482dd1f7f0090@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Beltane
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+DTSTAMP:20200101T000000Z
+UID:12e36013c8f3cbad@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Beltane\, a celebration of fertility\, anticipates the first s
+ igns of summer falling between the Spring Equinox and the Summer Solstice 
+ (in the Northern Hemisphere).
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Vesak Day)
+DTSTART:20260501T172306Z
+DTEND:20260501T173806Z
+DTSTAMP:20200101T000000Z
+UID:0f0af0e3640f59de@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Vesak\, also known as 'Buddha Purnima' or 'Buddha Day\,' is ce
+ lebrated on the day of the full moon in the month of Vesakha according to 
+ the Asian lunar calendars. This observance typically falls in April or May
+  in the Gregorian calendar. On Vesak Day\, Buddhists around the world comm
+ emorate events of significance to Buddhists of all traditions: the birth\,
+  enlightenment\, first sermon\, and the passing away of Gautama Buddha. Ea
+ ch of these events is believed to have occurred on the full moon.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eta Aquarids Meteor Shower
+DTSTART;VALUE=DATE:20260506
+DTEND;VALUE=DATE:20260508
+DTSTAMP:20200101T000000Z
+UID:fc71e8343a6ca2b8@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The waning gibbous moon will block out many of the fainter met
+ eors this year. Best viewing will be from a dark location after midnight. 
+ This shower peaks annually from April 19 to May 28\, and is known for prod
+ ucing up to 60 meteors per hour in the Southern Hemisphere and about 30 pe
+ r hour in the Northern Hemisphere. Originating from comet Halley\, these m
+ eteors radiate from the constellation Aquarius but are visible across the 
+ sky.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260509T211022Z
+DTEND:20260509T212522Z
+DTSTAMP:20200101T000000Z
+UID:aa8f1e65093d248f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260516T200058Z
+DTEND:20260516T201558Z
+DTSTAMP:20200101T000000Z
+UID:117846cd92150d0a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260523T111051Z
+DTEND:20260523T112551Z
+DTSTAMP:20200101T000000Z
+UID:c8089a2fe3264d6a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Blue Mead)
+DTSTART:20260531T084507Z
+DTEND:20260531T090007Z
+DTSTAMP:20200101T000000Z
+UID:d3b5c8ac12e81dec@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The full moon closest to the Summer Solstice (for those of you
+  in the Northern Hemisphere) is known as the Mead Moon. In ancient traditi
+ ons\, drinking mead under the 'Mead Moon' would promote healing\, fertilit
+ y and prosperity throughout the year. So let's crack open a bottle of hone
+ y wine! Of course we'll be drinking blue mead because when you've got two 
+ full moons in a single calendar month\, the second one is a 'blue moon'...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260608T100026Z
+DTEND:20260608T101526Z
+DTSTAMP:20200101T000000Z
+UID:1322f3992905de97@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260615T025404Z
+DTEND:20260615T030904Z
+DTSTAMP:20200101T000000Z
+UID:c474b3e218bf09cf@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:June Solstice
+DTSTART:20260621T082519Z
+DTEND:20260621T084019Z
+DTSTAMP:20200101T000000Z
+UID:8663ba505220d6c1@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:In the northern hemisphere\, this marks the first day of summe
+ r and is the day with most hours of light in the year -- when the Sun is f
+ arthest north. In the southern hemisphere\, this is your winter solstice\,
+  marking the shortest day of the year.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260621T215519Z
+DTEND:20260621T221019Z
+DTSTAMP:20200101T000000Z
+UID:4b1f50be19d1d411@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Begins
+DTSTART;VALUE=DATE:20260629
+DTEND;VALUE=DATE:20260630
+DTSTAMP:20200101T000000Z
+UID:1966cbf63d139019@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Do: Reconnect with an old friend! Don't: Believe everything yo
+ u think. Mercury Retrograde is of particular interest to *astrologically* 
+ minded folks\, and some people who have to deal with communications techno
+ logy. See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Strawberry)
+DTSTART:20260629T235635Z
+DTEND:20260630T001135Z
+DTSTAMP:20200101T000000Z
+UID:673c6893fc1c0a6d@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The full moon in June reminds us it's time to harvest strawber
+ ries\, at least in the northern hemisphere. If you're in the souther hemis
+ phere where it's mid-winter\, I guess this is the leafy greens and roots m
+ oon?
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Earth at Aphelion
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+DTSTAMP:20200101T000000Z
+UID:3378b2b28e139948@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:"Earth at Aphelion" refers to the point in Earth's orbit where
+  it is farthest from the Sun\, a phenomenon that occurs annually. This coi
+ ncides very nearly with winter solstice in the Southern Hemisphere\, leadi
+ ng to especially cold temperatures there due to the combined effect of Ear
+ th's axial tilt away from the Sun and the increased orbital distance. Brr!
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260707T192854Z
+DTEND:20260707T194354Z
+DTSTAMP:20200101T000000Z
+UID:938102991a95f47a@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260714T094331Z
+DTEND:20260714T095831Z
+DTSTAMP:20200101T000000Z
+UID:89f29b85eb093f4c@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260721T110531Z
+DTEND:20260721T112031Z
+DTSTAMP:20200101T000000Z
+UID:f26f63ba8d0da2e6@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Ends
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+DTSTAMP:20200101T000000Z
+UID:379578055eb9b711@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is primarily of interest to *astrologically* minded folks
+ . See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Delta Aquariid Meteor Shower
+DTSTART;VALUE=DATE:20260728
+DTEND;VALUE=DATE:20260730
+DTSTAMP:20200101T000000Z
+UID:b87db87a4dfb4720@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Whomp whomp. The full moon will outshine most of the meteors t
+ his year The Delta Aquariid shower burns from around July 18 to August 21.
+  Shooting stars are rising in mid-evening\, up high around 2 a.m. and low 
+ in the sky by dawn. Favoring the Southern Hemisphere and tropical Northern
+  Hemisphere regions like the southern U.S.\, this shower produces 15 to 20
+  meteors per hour. Originating from debris left by comets Marsden and Krac
+ ht\, these meteors radiate near the star Skat in the Aquarius constellatio
+ n. Unlike many showers\, the Delta Aquarids don't have a sharp peak\, inst
+ ead offering a steady display through late July and early August. During e
+ arly August\, they often coincide with the Perseids\, providing an enhance
+ d experience\, particularly from southerly latitudes.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Buck)
+DTSTART:20260729T143537Z
+DTEND:20260729T145037Z
+DTSTAMP:20200101T000000Z
+UID:77552dec582005a1@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:In July\, the Full Moon is the Buck Moon\, named after the new
+  antlers that emerge from a buck’s forehead around this time of the year
+ . It is also called Thunder Moon\, Hay Moon\, and (from pagan/medieval tim
+ es) the Wyrt Moon.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lughnasadh
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20260802
+DTSTAMP:20200101T000000Z
+UID:89f0e3dd90bbed8d@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Lughnasadh is celebrated near the midpoint of the Summer Solst
+ ice and the Autumn Equinox (Northern Hemisphere). It observes the traditio
+ nal start of the harvest season.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Reminder: Aug 2027 TOTAL Solar Eclipse
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20200101T000000Z
+UID:5ce54401d738e3b6@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Just as North America experienced twice-in-a-lifetime solar ec
+ lipses in 2017 and 2024\, on August 2nd 2027 Europe and Africa will have t
+ heir turn. The eclipse will start in Morocco\, sweep across the Mediterran
+ ean Sea\, and reach its peak totality in historic Luxor\, Egypt. Eclipsoph
+ ile says\, "Cloud cover for this eclipse is among the lowest I’ve analyz
+ ed over the last 45 years... Just about anywhere will present a good to ex
+ cellent opportunity to see this event and bathe in over six minutes of tot
+ ality." https://eclipsophile.com/tse2027/ If you live anywhere near the pa
+ th of totality and have never seen a total eclipse of the sun\, DO NOT MIS
+ S THIS OPPORTUNITY. If you live far away\, it's not too early to make trav
+ el plans. Many hotels in the path of totality are already fully booked.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260806T022124Z
+DTEND:20260806T023624Z
+DTSTAMP:20200101T000000Z
+UID:8f9ab23e07a43496@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Perseids Meteor Shower
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260814
+DTSTAMP:20200101T000000Z
+UID:13b79d0693bd9fad@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Hooray! Dark skies (no moon) interfering with one of the best 
+ showers of the year\, producing up to 60 meteors per hour at its peak. Alt
+ hough the predicted peak falls during the night of August 12-13\, it has a
+  long range: from July 14 to September 1. So\, you can start watching for 
+ these meteors in the early August morning hours. The Perseid meteor shower
+  is perhaps the most beloved meteor shower of the year in the Northern Hem
+ isphere. It’s a rich and steady shower. These fast and bright meteors ra
+ diate from a point in the constellation Perseus the Hero. As with all mete
+ or shower radiant points\, you don’t need to know Perseus to watch the s
+ hower. Instead\, the meteors appear in all parts of the sky\, frequently l
+ eaving persistent trails. Perseid meteors tend to strengthen in number fro
+ m midnight to the wee hours before dawn. These meteors are the result of o
+ ur passing through the tail of Comet Swift-Tuttle. For a while\, astronome
+ rs calculated that this comet would collide with the Earth during the Pers
+ eids in 2126. Such an impact would have spoiled any stargazing since the c
+ omet is the largest near-Earth object that periodically passes through our
+  sky. If Swift-Tuttle ever does hit the Earth\, its 60 km/s impact will be
+  about 27 times more energetic than the asteroid strike that wiped out the
+  dinosaurs.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Total Solar Eclipse (Spain and Mallorca)
+DTSTART:20260812T153400Z
+DTEND:20260812T195700Z
+DTSTAMP:20200101T000000Z
+UID:507fb26e3519a36e@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:To experience greatest totality\, you might get a lucky break 
+ in the clouds in Greenland or Iceland... but unlikely according to Eclipso
+ phile: "Two-thirds of the Moon’s shadow path falls over water and even a
+  casual glance at Figure 1 shows that ship-borne viewing sites will be cha
+ llenged to find good weather. Instead\, the best observing sites are on la
+ nd or close to land and of these\, Spain and Mallorca are the most promisi
+ ng."
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260812T173639Z
+DTEND:20260812T175139Z
+DTSTAMP:20200101T000000Z
+UID:8b94b6d4fead3b7b@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Venus\, the Evening Star
+DTSTART;VALUE=DATE:20260815
+DTEND;VALUE=DATE:20260816
+DTSTAMP:20200101T000000Z
+UID:131ea4bb2e2fa770@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Is that a plane landing in the western sky\, just after sunset
+ ? No\, it's Venus at its greatest eastern elongation (farthest from the Su
+ n and less washed out.) Did you know that Venus has phases\, like the Moon
+ ? In binoculars you can often see its crescent shape. But you’ll never s
+ ee a truly “full” Venus: that happens when the planet is on the far si
+ de of the Sun\, lost in its glare.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260820T024616Z
+DTEND:20260820T030116Z
+DTSTAMP:20200101T000000Z
+UID:55df2c10e20d55dd@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Partial Lunar Eclipse
+DTSTART:20260828T023300Z
+DTEND:20260828T065100Z
+DTSTAMP:20200101T000000Z
+UID:0cb9cb9e04b53ced@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is very nearly a full lunar eclipse at 96%\, and it will 
+ be at least somewhat visible to most of the population on earth (from Alas
+ ka to Egypt)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Sturgeon)
+DTSTART:20260828T041826Z
+DTEND:20260828T043326Z
+DTSTAMP:20200101T000000Z
+UID:32eb0abaf80f5c0c@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The term "Sturgeon Moon" refers to the full moon in August and
+  originates from Native American tribes in North America. They named it af
+ ter the sturgeon fish\, which was abundant and most easily caught in the G
+ reat Lakes and other major bodies of water during this time of the year. E
+ ver seen a sturgeon? Living dinosaurs! This fish species dates back to the
+  Late Cretaceous period\, around 100 million years ago\, making them one o
+ f the oldest surviving fish species. Google yourself some 'great lakes stu
+ rgeon' pictures. Weird looking\, but allegedly one of the tastiest fish in
+  the world.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20260904T075108Z
+DTEND:20260904T080608Z
+DTSTAMP:20200101T000000Z
+UID:0c8eeb9f1980a4df@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20260911T032655Z
+DTEND:20260911T034155Z
+DTSTAMP:20200101T000000Z
+UID:6bfd864c5ff061fd@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20260918T204341Z
+DTEND:20260918T205841Z
+DTSTAMP:20200101T000000Z
+UID:a6f7a7b028170c19@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:September Equinox
+DTSTART:20260923T000500Z
+DTEND:20260923T002000Z
+DTSTAMP:20200101T000000Z
+UID:3f582e88f073d593@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The Sun will beam down directly on the equator giving us just 
+ about equal amounts of day and night in most parts of the world. North of 
+ the equator\, this is your Autumnal Equinox. If you live south of the equa
+ tor\, this is your Spring Equinox. Also\, try balancing an egg on its end!
+  Whether or not you succeed has nothing to do with the Equinox\, but it's 
+ still a fun game to try on any day of the year. :)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Harvest)
+DTSTART:20260926T164857Z
+DTEND:20260926T170357Z
+DTSTAMP:20200101T000000Z
+UID:896f2dc7ddd9012d@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The Farmer's Almanac described this as the Harvest Moon becaus
+ e it gave farmers several extra evenings of moonlight to allow them to fin
+ ish their harvests before the frosts of fall arrived. Tender vegetables su
+ ch as tomatoes\, peppers\, winter squash\, and pumpkins must be picked bef
+ ore the first frost. "Come a little bit closer Hear what I have to say Jus
+ t like children sleepin' We could dream this night away But there's a full
+  moon risin' Let's go dancin' in the light We know where the music's playi
+ n' Let's go out and feel the night Because I'm still in love with you I wa
+ nt to see you dance again Because I'm still in love with you On this harve
+ st moon..." – Neil Young
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20261003T132458Z
+DTEND:20261003T133958Z
+DTSTAMP:20200101T000000Z
+UID:469d9bf96cb5a065@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturn Crazy Bright
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+DTSTAMP:20200101T000000Z
+UID:da5b90eacc444a08@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Saturn will be at "opposition" -- its closest approach to Eart
+ h. It will be brighter this week than any other time of the year and will 
+ be visible all night long. This is the best time to view and photograph Sa
+ turn and its moons. A medium-sized or larger telescope will allow you to s
+ ee Saturn's rings and a few of its brightest moons. Fun fact: Saturn's rin
+ gs are relatively new. They coalesced around the same time that trees and 
+ sharks were making their first appearance on Earth some 400 million years 
+ ago.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Draconids Meteor Shower
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+DTSTAMP:20200101T000000Z
+UID:0224391267e0b0de@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The waning crescent moon will not be much of a problem this ye
+ ar. Bonus\, you you don't have to wake up early for this one! The radiant 
+ point is highest in the sky just as darkness falls. The cause of this show
+ er – Comet 21P/Giacobini-Zinner – was at perihelion in March of this y
+ ear. Will we finally see a storm of Draconid meteors this year? Yes please
+ ! The radiant point for the Draconid meteor shower almost coincides with t
+ he head of the constellation Draco the Dragon in the northern sky. That’
+ s why you can view the Draconids best from the Northern Hemisphere (and ea
+ rly in the Evening.)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20261010T155001Z
+DTEND:20261010T160501Z
+DTSTAMP:20200101T000000Z
+UID:58e82a20ac9fe9e9@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20261018T161235Z
+DTEND:20261018T162735Z
+DTSTAMP:20200101T000000Z
+UID:593949b1248201fd@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Orionids Meteor Shower
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261023
+DTSTAMP:20200101T000000Z
+UID:df893b4f1f8a6027@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The waxing gibbous moon will set around midnight\, so watch fo
+ r meteors just midnight through the wee hours of dawn. These fast-moving m
+ eteors sometimes produce bright fireballs\, which might be able to overcom
+ e a moonlit glare. If you trace these meteors backward\, they seem to radi
+ ate from the Club of the famous constellation Orion the Hunter. The Orioni
+ ds is produced by dust grains left behind by comet Halley\, which has been
+  known and observed since ancient times.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Begins
+DTSTART;VALUE=DATE:20261024
+DTEND;VALUE=DATE:20261025
+DTSTAMP:20200101T000000Z
+UID:98a16eda8113a42b@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Yes! Resume working on that abandoned project. But don't sign 
+ that contract before re-reading it three times. Mercury Retrograde is of p
+ articular interest to *astrologically* minded folks\, and some people who 
+ have to deal with communications technology. See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon (Hunters)
+DTSTART:20261026T041144Z
+DTEND:20261026T042644Z
+DTSTAMP:20200101T000000Z
+UID:97b6c85ae17f815e@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Known as the "Hunters Moon" because at this time of year the l
+ eaves are falling and the game is fat and ready to hunt.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Samhain
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+DTSTAMP:20200101T000000Z
+UID:6bf6e2cfe3daffb2@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Samhain marks the last of the year's four cross-quarter festiv
+ als in the Wheel of the Year\, celebrated by many in Neopagan and Wiccan t
+ raditions. Positioned between the Autumn Equinox and the Winter Solstice i
+ n the Northern Hemisphere\, it serves as a time to honor and remember the 
+ deceased.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20261101T202821Z
+DTEND:20261101T204321Z
+DTSTAMP:20200101T000000Z
+UID:00dc202075639a04@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:(Possible) Taurid Fireballs
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261106
+DTSTAMP:20200101T000000Z
+UID:a5131b6b1779f095@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This year\, a waning crescent moon shouldn't interfere with th
+ e show. The Taurid meteor shower\, which includes both Southern and Northe
+ rn Taurids\, is known for its long duration\, typically lasting from Septe
+ mber 28 to December 2\, but it generally offers only about five meteors pe
+ r hour even at its peak. The Taurids are notable for a high percentage of 
+ fireballs\, or exceptionally bright meteors.The American Meteor Society po
+ inted to “a seven-year periodicity” with Taurid fireballs. 2008 and 20
+ 15 both produced them. 2022 did as well. Fingers crossed for 2029? The bes
+ t viewing times for the Taurids are typically around midnight\, when the c
+ onstellation Taurus is highest in the sky. The Taurids are unusual in havi
+ ng two separate streams: one produced by debris from Asteroid 2004 TG10 an
+ d the other from Comet 2P Encke.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20261109T070203Z
+DTEND:20261109T071703Z
+DTSTAMP:20200101T000000Z
+UID:9b53da7eee8787af@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mercury Retrograde Ends
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+DTSTAMP:20200101T000000Z
+UID:93c827be4818ea72@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is primarily of interest to *astrologically* minded folks
+ . See URL for more info...
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Leonids Meteor Shower
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261119
+DTSTAMP:20200101T000000Z
+UID:0f8edfe7ea172e56@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The waxing gibbous moon will set shortly after midnight\, so w
+ ait until then to look for meteors. It peaks this year on the night of the
+  17th and morning of the 18th Here's a bit of history: The Leonids\, typic
+ ally an average shower\, occasionally produces extraordinary meteor storms
+ . In 1966\, observers witnessed thousands of meteors per minute during a s
+ pectacular 15-minute period on November 17. Meteors seemed to fall like ra
+ in\, all streaming from the constellation Leo the Lion. This event left a 
+ lasting impression of Earth moving through space\, amidst a dense meteor s
+ tream. While Leonid meteor storms recur approximately every 33 to 34 years
+ \, recent occurrences haven't matched the intensity of 1966. Usually\, the
+  Leonids peak at 10-15 meteors per hour and are most active after midnight
+ \, with the highest numbers just before dawn. The Leonids are unique for t
+ heir roughly 33-year cyclonic peak\, with the last major event in 2001. (S
+ o maybe mark your calendars for November 2033?) The shower\, resulting fro
+ m dust grains left by comet Tempel-Tuttle\, discovered in 1865\, runs annu
+ ally from November 6-30. While meteors radiate from Leo\, they can be seen
+  across the sky.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20261117T114745Z
+DTEND:20261117T120245Z
+DTSTAMP:20200101T000000Z
+UID:e927db1c53ef83b6@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Super Full Moon (Kartik Purnima)
+DTSTART:20261124T145329Z
+DTEND:20261124T150829Z
+DTSTAMP:20200101T000000Z
+UID:0b6f48251e4b7292@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Kartik Purnima\, a revered festival in Hinduism\, is celebrate
+ d on the full moon day of the Hindu month of Kartik. This festival holds g
+ reat significance as it commemorates Lord Shiva's triumph over the demon T
+ ripurasura\, and is also associated with Lord Krishna's defeat of the demo
+ n Narakasura. This auspicious day symbolizes the victory of good over evil
+  and provides an opportunity to admire the moon’s splendor and ponder it
+ s spiritual importance.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20261201T060835Z
+DTEND:20261201T062335Z
+DTSTAMP:20200101T000000Z
+UID:d1c41dfec9d5b145@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20261209T005146Z
+DTEND:20261209T010646Z
+DTSTAMP:20200101T000000Z
+UID:87a8641b6873b406@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Geminids "King" Meteor Shower
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261215
+DTSTAMP:20200101T000000Z
+UID:fa8248cfd03c2c14@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is an excellent year for viewing the Geminids. The waxing
+  crescent moon will set early in the evening leaving dark skies for what s
+ hould be an excellent show. In 2025\, we saw 150 multicolored meteors per 
+ hour\, a significant increase from the typical 120. Since the radiant rise
+ s in mid-evening\, you can watch for Geminids all night on December 13-14.
+  The days before and after might be good as well. The bold\, bright white 
+ and slow moving Geminids give us one of the Northern Hemisphere’s best s
+ howers. They’re also visible\, at lower rates\, from the Southern Hemisp
+ here. The meteors are plentiful\, rivaling the August Perseids. Most meteo
+ r showers are the result of us passing though comet trails. These meteors 
+ are the debris left behind by an *asteroid* known as 3200 Phaethon\, disco
+ vered in 1982. The shower runs annually from December 7-17. Meteors will r
+ adiate from the constellation Gemini\, but can appear anywhere in the sky.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20261217T054236Z
+DTEND:20261217T055736Z
+DTSTAMP:20200101T000000Z
+UID:0dace44c36750360@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ursids Meteor Shower
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261223
+DTSTAMP:20200101T000000Z
+UID:444b6015e257615e@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This year lands the Ursids right on top of the full moon. Give
+ n that it's a minor shower... probably best just to get some sleep tonight
+  :) The Ursids is a minor meteor shower producing about 5-10 meteors per h
+ our. It is produced by dust grains left behind by comet Tuttle\, which was
+  first discovered in 1790. The shower runs annually from December 17-25. I
+ t peaks this year on the the night of the 21st and morning of the 22nd. Me
+ teors will radiate from the constellation Ursa Minor\, but can appear anyw
+ here in the sky.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:December Solstice
+DTSTART:20261221T205038Z
+DTEND:20261221T210538Z
+DTSTAMP:20200101T000000Z
+UID:7d6de2b415f8951e@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This marks the beginning of winter (in the northern hemisphere
+ ) and the beginning of summer (in the southern hemisphere.) The winter sol
+ stice is the shortest day of the year\, respectively\, in the sense that t
+ he length of time elapsed between sunrise and sunset on this day is a mini
+ mum for the year. Of course\, daylight saving time means that the first Su
+ nday in April has 23 hours and the last Sunday in October has 25 hours\, b
+ ut these human meddlings with the calendar and do not correspond to the ac
+ tual number of daylight hours. If you live in the southern hemisphere\, th
+ is is your Summer Solstice\, and good cause for celebrating the longest da
+ y of the year.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Super Full Moon (Bitter)
+DTSTART:20261224T012809Z
+DTEND:20261224T014309Z
+DTSTAMP:20200101T000000Z
+UID:02680ba674700bd2@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Brr! The December full moon is also known as the Ice Moon\, Sn
+ ow Moon\, Long Nights Moon\, and my very favorite (from the Cree)\, Frost 
+ Exploding Trees Moon. "We saw 47 below on our porch\, and we didn't look a
+ gain. I would hear these bangs and I blamed it on the house expanding or c
+ ontracting\, or whatever\, from the cold\, but it was the trees exploding.
+  It was the bark bursting\, and you could hear it. That's how wild it was.
+ " — Shirley Loudon
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20261230T185925Z
+DTEND:20261230T191425Z
+DTSTAMP:20200101T000000Z
+UID:c82f5989d281af53@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:HAPPY NEW YEAR from your Astronomy Calendar
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20200101T000000Z
+UID:ab34ba0534b418e4@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This event is in your calendar because at some point you subsc
+ ribed to Canton Becker's moon and astronomical events calendar. If you are
+  reading this on January 1\, 2027 and you ONLY see moon/solstice/equinox e
+ vents from this point forward\, you may need to resubscribe: https://canto
+ nbecker.com/astronomy-calendar/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270107T202418Z
+DTEND:20270107T203918Z
+DTSTAMP:20200101T000000Z
+UID:7a87a145b387b12f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270115T203427Z
+DTEND:20270115T204927Z
+DTSTAMP:20200101T000000Z
+UID:ad95235caba3d96f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270122T121718Z
+DTEND:20270122T123218Z
+DTSTAMP:20200101T000000Z
+UID:ebbcc13c36ef4e4d@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270129T105524Z
+DTEND:20270129T111024Z
+DTSTAMP:20200101T000000Z
+UID:8ffe35e8d4eda20f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270206T155602Z
+DTEND:20270206T161102Z
+DTSTAMP:20200101T000000Z
+UID:874f4dc06a638bf2@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270214T075825Z
+DTEND:20270214T081325Z
+DTSTAMP:20200101T000000Z
+UID:d850d0b043eae054@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270220T232334Z
+DTEND:20270220T233834Z
+DTSTAMP:20200101T000000Z
+UID:341d1b460fe59334@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270228T051625Z
+DTEND:20270228T053125Z
+DTSTAMP:20200101T000000Z
+UID:4315e1487a57af2e@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270308T092924Z
+DTEND:20270308T094424Z
+DTSTAMP:20200101T000000Z
+UID:435726a08b9cc7bd@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270315T162507Z
+DTEND:20270315T164007Z
+DTSTAMP:20200101T000000Z
+UID:02ff7897790013de@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:March Equinox
+DTSTART:20270320T202432Z
+DTEND:20270320T203932Z
+DTSTAMP:20200101T000000Z
+UID:b03893d746038196@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This is the date when night and day are most nearly the same l
+ ength. If you live in the northern hemisphere\, happy first day of spring!
+  In the southern hemisphere\, the vernal equinox corresponds to the first 
+ day of fall.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270322T104343Z
+DTEND:20270322T105843Z
+DTSTAMP:20200101T000000Z
+UID:7312d99662d4bb1f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270330T005351Z
+DTEND:20270330T010851Z
+DTSTAMP:20200101T000000Z
+UID:55a5d9ff7d757a85@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270406T235105Z
+DTEND:20270407T000605Z
+DTSTAMP:20200101T000000Z
+UID:f39788f5156f4a9b@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270413T225633Z
+DTEND:20270413T231133Z
+DTSTAMP:20200101T000000Z
+UID:30112e39d6249b17@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270420T222704Z
+DTEND:20270420T224204Z
+DTSTAMP:20200101T000000Z
+UID:88653a8f692a4d72@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270428T201746Z
+DTEND:20270428T203246Z
+DTSTAMP:20200101T000000Z
+UID:6f4ccbf7a9af28cf@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270506T105832Z
+DTEND:20270506T111332Z
+DTSTAMP:20200101T000000Z
+UID:9067037d50e0ddc4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270513T044347Z
+DTEND:20270513T045847Z
+DTSTAMP:20200101T000000Z
+UID:332fb7355b65bbe4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270520T105855Z
+DTEND:20270520T111355Z
+DTSTAMP:20200101T000000Z
+UID:11a6084e46f33640@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270528T135750Z
+DTEND:20270528T141250Z
+DTSTAMP:20200101T000000Z
+UID:0a2aaa147e9c6079@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270604T194015Z
+DTEND:20270604T195515Z
+DTSTAMP:20200101T000000Z
+UID:38b590b5f0e02f8f@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270611T105602Z
+DTEND:20270611T111102Z
+DTSTAMP:20200101T000000Z
+UID:3643211dd9bf5bb4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270619T004414Z
+DTEND:20270619T005914Z
+DTSTAMP:20200101T000000Z
+UID:61bc42dd7ab74bd1@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:June Solstice
+DTSTART:20270621T141050Z
+DTEND:20270621T142550Z
+DTSTAMP:20200101T000000Z
+UID:c761a3cf776de419@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:In the northern hemisphere\, this marks the first day of summe
+ r and is the day with most hours of light in the year -- when the Sun is f
+ arthest north. In the southern hemisphere\, this is your winter solstice\,
+  marking the shortest day of the year.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270627T045415Z
+DTEND:20270627T050915Z
+DTSTAMP:20200101T000000Z
+UID:ebbfb99aba204da6@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270704T030158Z
+DTEND:20270704T031658Z
+DTSTAMP:20200101T000000Z
+UID:ad3745c2a604975e@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270710T183855Z
+DTEND:20270710T185355Z
+DTSTAMP:20200101T000000Z
+UID:1085f7c5294a50aa@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270718T154448Z
+DTEND:20270718T155948Z
+DTSTAMP:20200101T000000Z
+UID:e276a64292fbf8d7@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270726T165449Z
+DTEND:20270726T170949Z
+DTSTAMP:20200101T000000Z
+UID:f3cc3f3b1a076ac4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:S. EUROPE / N. AFRICA TOTAL SOLAR ECLIPSE
+DTSTART:20270802T073000Z
+DTEND:20270802T124300Z
+DTSTAMP:20200101T000000Z
+UID:a1846663a0ed0f37@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:Just as North America experienced twice-in-a-lifetime solar ec
+ lipses in 2017 and 2024\, Europe and Africa will have their turn. The ecli
+ pse will start in Morocco\, sweep across the Mediterranean Sea\, and reach
+  its peak totality in historic Luxor\, Egypt. https://eclipsophile.com/tse
+ 2027/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270802T100508Z
+DTEND:20270802T102008Z
+DTSTAMP:20200101T000000Z
+UID:a2de6a92a943cfab@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270809T045405Z
+DTEND:20270809T050905Z
+DTSTAMP:20200101T000000Z
+UID:06f69a25d5104da8@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270817T072835Z
+DTEND:20270817T074335Z
+DTSTAMP:20200101T000000Z
+UID:dd8b397aa1112417@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270825T022715Z
+DTEND:20270825T024215Z
+DTSTAMP:20200101T000000Z
+UID:29d7f41c177d32e4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270831T174105Z
+DTEND:20270831T175605Z
+DTSTAMP:20200101T000000Z
+UID:08555ce79201887e@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20270907T183113Z
+DTEND:20270907T184613Z
+DTSTAMP:20200101T000000Z
+UID:4ad262e03111784e@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20270915T230326Z
+DTEND:20270915T231826Z
+DTSTAMP:20200101T000000Z
+UID:d3ad4756d38a0a76@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:September Equinox
+DTSTART:20270923T060132Z
+DTEND:20270923T061632Z
+DTSTAMP:20200101T000000Z
+UID:a4dd8cf359673fb9@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The Sun will beam down directly on the equator giving us just 
+ about equal amounts of day and night in most parts of the world. North of 
+ the equator\, this is your Autumnal Equinox. If you live south of the equa
+ tor\, this is your Spring Equinox. Also\, try balancing an egg on its end!
+  Whether or not you succeed has nothing to do with the Equinox\, but it's 
+ still a fun game to try on any day of the year. :)
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20270923T102022Z
+DTEND:20270923T103522Z
+DTSTAMP:20200101T000000Z
+UID:fa061dcd17f6b9d8@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20270930T023559Z
+DTEND:20270930T025059Z
+DTSTAMP:20200101T000000Z
+UID:8312e359951c4ebc@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20271007T114718Z
+DTEND:20271007T120218Z
+DTSTAMP:20200101T000000Z
+UID:b0dea867f1c6af30@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20271015T134655Z
+DTEND:20271015T140155Z
+DTSTAMP:20200101T000000Z
+UID:066d51e0a0bbdca7@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20271022T172903Z
+DTEND:20271022T174403Z
+DTSTAMP:20200101T000000Z
+UID:9c9d657b84f17226@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20271029T133628Z
+DTEND:20271029T135128Z
+DTSTAMP:20200101T000000Z
+UID:745da45272a82133@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20271106T075955Z
+DTEND:20271106T081455Z
+DTSTAMP:20200101T000000Z
+UID:78c89048362a5f10@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20271114T032550Z
+DTEND:20271114T034050Z
+DTSTAMP:20200101T000000Z
+UID:79e108965a63a56c@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20271121T004807Z
+DTEND:20271121T010307Z
+DTSTAMP:20200101T000000Z
+UID:9132053381bef4d6@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20271128T032421Z
+DTEND:20271128T033921Z
+DTSTAMP:20200101T000000Z
+UID:0c22c9c33748f831@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌓 First Quarter Moon
+DTSTART:20271206T052203Z
+DTEND:20271206T053703Z
+DTSTAMP:20200101T000000Z
+UID:83b2948c10d371c4@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌕 Full Moon
+DTSTART:20271213T160842Z
+DTEND:20271213T162342Z
+DTSTAMP:20200101T000000Z
+UID:3a08277e22b0671b@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌗 Third Quarter Moon
+DTSTART:20271220T091049Z
+DTEND:20271220T092549Z
+DTSTAMP:20200101T000000Z
+UID:70c0f626579ca3eb@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:December Solstice
+DTSTART:20271222T024253Z
+DTEND:20271222T025753Z
+DTSTAMP:20200101T000000Z
+UID:7d20b06deb6e3d2f@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:This marks the beginning of winter (in the northern hemisphere
+ ) and the beginning of summer (in the southern hemisphere.) The winter sol
+ stice is the shortest day of the year\, respectively\, in the sense that t
+ he length of time elapsed between sunrise and sunset on this day is a mini
+ mum for the year. Of course\, daylight saving time means that the first Su
+ nday in April has 23 hours and the last Sunday in October has 25 hours\, b
+ ut these human meddlings with the calendar and do not correspond to the ac
+ tual number of daylight hours. If you live in the southern hemisphere\, th
+ is is your Summer Solstice\, and good cause for celebrating the longest da
+ y of the year.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:🌑 New Moon
+DTSTART:20271227T201214Z
+DTEND:20271227T202714Z
+DTSTAMP:20200101T000000Z
+UID:f606cc6bec6c6a00@piton-calendars
+CATEGORIES:ASTRO
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Apophis Asteroid Fly-By
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290414
+DTSTAMP:20200101T000000Z
+UID:e7c8f740f6e08d68@piton-calendars
+CATEGORIES:ASTRO
+DESCRIPTION:The Apophis asteroid will pass less than 20\,000 miles (32\,00
+ 0 kilometers) from our planet's surface – closer than the distance of ge
+ osynchronous satellites. During the approach\, Apophis should be visible t
+ o observers in the Eastern Hemisphere with a brightness magnitude of 3.1 -
+ - no need for a telescope or binoculars. The asteroid is 370 meters wide. 
+ Were it to impact Earth\, it would hit with 1200 megatons of force leaving
+  a 5km impact crater.
+END:VEVENT
+END:VCALENDAR
